@@ -1,0 +1,6 @@
+{
+  "name": "Client Data Manager",
+  "description": "Master client information, corporate registration, tax, VAT, and payment records manager with CSV and JSON import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
